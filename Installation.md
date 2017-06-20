@@ -11,6 +11,6 @@ For contributions see the [[Contributing]] guide.
 # Alternative methods
 
 1. Install using [git clone](https://git-scm.com/docs/git-clone).
-1. use <https://duckduckgo.com> to search being tracked.
+1. use <https://duckduckgo.com> to search without being tracked.
 1. _This method is not fully tested_
 1. **use your imagination!**
